@@ -3,7 +3,7 @@ Phun xăm mày là một trong những xu hướng làm đẹp khiến các eva 
 Thời gian thêu lông mày mất bao lâu
 Phun thêu lông mày Thái Lan tạo cá tính riêng
 ![](https://thucucclinics.com/wp-content/uploads/2018/01/phun-xam-long-may-co-pha-tuong-khong-4.jpg)
-Để giúp chị em giải pháp mọi thắc mắc xoay quanh vấn đề tướng số khi xăm chân mày, chúng tôi chia sẻ các thông tin hưu ích sau:
+Để giúp chị em giải pháp mọi thắc mắc xoay quanh vấn đề tướng số khi xăm chân mày, chúng tôi chia sẻ các thông tin hưu ích sau:[phun xăm lông mày là xu hướng phái đẹp](https://medium.com/@thammy/phun-x%C4%83m-m%C3%A0y-l%C3%A0-m%E1%BB%99t-trong-nh%E1%BB%AFng-xu-h%C6%B0%E1%BB%9Bng-l%C3%A0m-%C4%91%E1%BA%B9p-4e7982684741)
 
 Chân mày phong thủy là gì?
 Trong quan niệm của người phương Đông hình dáng bên ngoài có thể quyết định đến vận mệnh, tính cách, số phận, cuộc đời của chủ nhân. Vì vậy, quan niệm phong thủy, nhân tướng họ cho rằng: Thông qua hình dáng, tướng mày cũng có thể nhận diện được tính cách, vận số của mỗi người.
@@ -51,7 +51,7 @@ Phun xăm lông mày là phương pháp làm đẹp sử dụng công nghệ phu
 Trong phun xăm lông mày có nhiều kỹ thuật được ứng dụng như thêu lông mày, xăm lông mày, điêu khắc lông mày. Vậy, khi thay đổi dáng mày vốn có của chủ nhân, liệu thêu lông mày có thay đổi tướng số? hay xăm lông mày có ảnh hưởng gì không? Hay xăm lông mày có phá tướng không?
 
 
-Phái đẹp hãy lựa chọn địa chỉ phun mày uy tín để có dáng mày đẹp.
+Phái đẹp hãy lựa chọn [địa chỉ phun mày uy tín](https://github.com/thammylamdep/phun-xam-long-may-co-pha-tuong-khong/wiki/Ph%C3%A1i-%C4%91%E1%BA%B9p-h%C3%A3y-l%E1%BB%B1a-ch%E1%BB%8Dn-%C4%91%E1%BB%8Ba-ch%E1%BB%89-phun-m%C3%A0y-uy-t%C3%ADn-%C4%91%E1%BB%83-c%C3%B3-d%C3%A1ng-m%C3%A0y-%C4%91%E1%BA%B9p)để có dáng mày đẹp.
 Theo các chuyên gia phun xăm và nhiều eva “sành làm đẹp”: Phun xăm lông mày không chỉ giúp bạn sở hữu cặp lông mày sắc nét, tự hiên hơn mà còn giúp bạn sở hữu dáng mày, tướng mày cân đối hài hòa với khuôn mặt hơn, tương xứng với ngũ quan hơn. Đồng thời, chân mày sau phun xăm nhìn đều màu, sắc nét, bóng mịn – là đặc điểm về quan niệm chân mày phong thủy được đánh giá cao.
 ![](https://thucucclinics.com/wp-content/uploads/2018/01/phun-xam-long-may-co-pha-tuong-khong-2.jpg)
 
